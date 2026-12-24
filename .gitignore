@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime state
+*.db
+*.db-wal
+*.db-shm
+dorks_dynamic.txt
+deepseek_usage.json
+
+# Generated output: may contain account numbers and other personal data
+batches/
+evidence/
+clusters*.json
+evidence_raw.json
+abuse_drafts*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
